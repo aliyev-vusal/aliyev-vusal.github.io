@@ -71,6 +71,19 @@
       color: #fff;
     }
   </style>
+  <style>
+    .pd-open{display:block;width:100%;padding:0 0 16px;border:0;background:none;text-align:center;color:inherit;cursor:pointer;font:inherit}
+    .pd-open video{display:block;width:100%;height:auto}.pd-open:focus-visible{outline:3px solid #0563bb;outline-offset:2px}
+    .pd-title{display:block;margin-top:14px;color:#0563bb}.pd-text{display:block;font-size:.875em;padding:4px 12px 0}.pd-more{display:block;margin-top:8px;font-size:.875em;color:#0563bb;text-decoration:underline}
+    .pd{width:min(1180px,94vw);max-width:none;max-height:94vh;overflow:auto;padding:0;border:0;border-radius:8px;color:#45505b;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+    .pd::backdrop{background:rgba(20,28,38,.72)}
+    .pd-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;background:#fff;border-bottom:1px solid #dfe3e7}
+    .pd-head h3{margin:0;font-size:22px;font-weight:700}.pd-x{border:1px solid #0563bb;border-radius:4px;background:#fff;color:#0563bb;padding:8px 16px;cursor:pointer}.pd-x:hover{background:#0563bb;color:#fff}
+    .pd>video{display:block;width:100%;height:auto;background:#f2f2f0}
+    .pd-body{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:24px 22px 6px}.pd-body h4{font-size:18px;font-weight:700;color:#0563bb}.pd-body ul{padding-left:20px;margin:0}.pd-body li{margin-bottom:6px}
+    .pd-demo{padding:0 22px 18px;margin:0;font-size:14px;color:#6b7580}
+    @media(max-width:700px){.pd-body{grid-template-columns:1fr;gap:16px}.pd-head h3{font-size:19px}}
+  </style>
 </head>
 
 <body>
@@ -470,6 +483,18 @@
 
         <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="200">
 
+          <!-- Goodnight Inn -->
+          <div class="col-lg-4 col-md-6 portfolio-item">
+            <div class="portfolio-wrap pd-card">
+              <button type="button" class="pd-open" data-dialog="pd-goodnight-inn">
+                <video class="img-fluid img-thumbnail" poster="assets/video/goodnight-inn.jpg" width="1920" height="1080" muted loop playsinline preload="none"><source src="assets/video/goodnight-inn.mp4" type="video/mp4"></video>
+                <span class="pd-title" data-i18n="proj_goodnight_inn_title">Goodnight Inn</span>
+                <span class="pd-text" data-i18n="proj_goodnight_inn_text">Markenanalyse und Investitionsstrategie einer Hotelmarke für die Dataviz World Champs.</span>
+                <span class="pd-more" data-i18n="pd_more">Details ansehen</span>
+              </button>
+            </div>
+          </div>
+
           <!-- Project 1 -->
           <div class="col-lg-4 col-md-6 portfolio-item">
             <div class="portfolio-wrap">
@@ -719,6 +744,17 @@
         cert6_info: "Ausgestellt Feb 2025 • Kenntnisse: Data Engineering, SQL, Warehousing, Governance",
         cert7_info: "Ausgestellt Feb 2025 • Kenntnisse: Docker-Produkte, Containerisierung",
         cert8_info: "Kenntnisse: Datenbanken, DBeaver",
+        pd_what: "Was macht dieses Dashboard?",
+        pd_feat: "Funktionen",
+        pd_close: "Schließen",
+        pd_more: "Details ansehen",
+        pd_demo: "Alle gezeigten Daten sind erfunden.",
+        proj_goodnight_inn_title: "Goodnight Inn",
+        proj_goodnight_inn_text: "Markenanalyse und Investitionsstrategie einer Hotelmarke für die Dataviz World Champs.",
+        proj_goodnight_inn_long: "Zeigt dem Vorstand einer Hotelmarke, wo die Marke steht und wo sich Investitionen lohnen. Beitrag für die Dataviz World Champs.",
+        proj_goodnight_inn_f1: "Sechs Kennzahlen mit Entwicklung seit 2021",
+        proj_goodnight_inn_f2: "Alle Hotels als 3D-Stadt, sortiert nach Renovierungsalter",
+        proj_goodnight_inn_f3: "Zweite Seite mit Investitionsstrategie und Szenarien",
         proj_pollmeier_title: "Pollmeier – Power BI Dashboard",
         footer_rights: "Alle Rechte vorbehalten."
       },
@@ -817,6 +853,17 @@
         cert6_info: "Issued Feb 2025 • Skills: Data Engineering, SQL, Warehousing, Governance",
         cert7_info: "Issued Feb 2025 • Skills: Docker Products, Containerization",
         cert8_info: "Skills: Databases, DBeaver",
+        pd_what: "What does this dashboard do?",
+        pd_feat: "Features",
+        pd_close: "Close",
+        pd_more: "View details",
+        pd_demo: "All data shown is fictional.",
+        proj_goodnight_inn_title: "Goodnight Inn",
+        proj_goodnight_inn_text: "Brand analysis and investment strategy of a hotel brand for the Dataviz World Champs.",
+        proj_goodnight_inn_long: "Shows the board of a hotel brand where the brand stands and where investment pays off. Entry for the Dataviz World Champs.",
+        proj_goodnight_inn_f1: "Six key figures with their trend since 2021",
+        proj_goodnight_inn_f2: "All hotels as a 3D city, sorted by years since renovation",
+        proj_goodnight_inn_f3: "Second page with investment strategy and scenarios",
         proj_pollmeier_title: "Pollmeier – Power BI Dashboard",
         footer_rights: "All Rights Reserved."
       },
@@ -915,6 +962,17 @@
         cert6_info: "Verilmə tarixi: Fev 2025 • Bacarıqlar: Data Engineering, SQL, Warehousing, Governance",
         cert7_info: "Verilmə tarixi: Fev 2025 • Bacarıqlar: Docker Məhsulları, Konteynerləşdirmə",
         cert8_info: "Bacarıqlar: Verilənlər Bazaları, DBeaver",
+        pd_what: "Bu dashboard nə iş görür?",
+        pd_feat: "Əsas funksiyalar",
+        pd_close: "Bağla",
+        pd_more: "Ətraflı bax",
+        pd_demo: "Göstərilən bütün məlumatlar uydurmadır.",
+        proj_goodnight_inn_title: "Goodnight Inn",
+        proj_goodnight_inn_text: "Dataviz World Champs üçün otel brendinin təhlili və investisiya strategiyası.",
+        proj_goodnight_inn_long: "Otel brendinin rəhbərliyinə brendin vəziyyətini və harada investisiyanın sərfəli olduğunu göstərir. Dataviz World Champs müsabiqəsi üçün hazırlanıb.",
+        proj_goodnight_inn_f1: "2021-ci ildən dəyişimi ilə altı əsas göstərici",
+        proj_goodnight_inn_f2: "Bütün otellər təmir yaşına görə düzülmüş 3D şəhər kimi",
+        proj_goodnight_inn_f3: "İkinci səhifədə investisiya strategiyası və ssenarilər",
         proj_pollmeier_title: "Pollmeier – Power BI İnformasiya Paneli",
         footer_rights: "Bütün hüquqlar qorunur."
       }
@@ -967,6 +1025,31 @@
     });
   </script>
 
+  <dialog class="pd" id="pd-goodnight-inn" aria-labelledby="pdt-goodnight-inn">
+    <div class="pd-head"><h3 id="pdt-goodnight-inn" data-i18n="proj_goodnight_inn_title">Goodnight Inn</h3><button type="button" class="pd-x" data-i18n="pd_close">Schließen</button></div>
+    <video poster="assets/video/goodnight-inn.jpg" width="1920" height="1080" muted loop playsinline controls preload="none"><source src="assets/video/goodnight-inn.mp4" type="video/mp4"></video>
+    <div class="pd-body"><div><h4 data-i18n="pd_what">Was macht dieses Dashboard?</h4><p data-i18n="proj_goodnight_inn_long">Zeigt dem Vorstand einer Hotelmarke, wo die Marke steht und wo sich Investitionen lohnen. Beitrag für die Dataviz World Champs.</p></div><div><h4 data-i18n="pd_feat">Funktionen</h4><ul><li data-i18n="proj_goodnight_inn_f1">Sechs Kennzahlen mit Entwicklung seit 2021</li><li data-i18n="proj_goodnight_inn_f2">Alle Hotels als 3D-Stadt, sortiert nach Renovierungsalter</li><li data-i18n="proj_goodnight_inn_f3">Zweite Seite mit Investitionsstrategie und Szenarien</li></ul></div></div>
+    <p class="pd-demo" data-i18n="pd_demo">Alle gezeigten Daten sind erfunden.</p>
+  </dialog>
+  <script>
+    (function () {
+      var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var play = function (v) { var r = v.play(); if (r) r.catch(function () {}); };
+      var cards = document.querySelectorAll('.pd-open video');
+      if (!calm && 'IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? play(e.target) : e.target.pause(); }); }, { threshold: 0.25 });
+        cards.forEach(function (v) { io.observe(v); });
+      }
+      document.querySelectorAll('.pd-open').forEach(function (b) {
+        b.addEventListener('click', function () { var d = document.getElementById(b.dataset.dialog); d.showModal(); document.body.style.overflow = 'hidden'; if (!calm) play(d.querySelector('video')); });
+      });
+      document.querySelectorAll('dialog.pd').forEach(function (d) {
+        d.querySelector('.pd-x').addEventListener('click', function () { d.close(); });
+        d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+        d.addEventListener('close', function () { document.body.style.overflow = ''; d.querySelector('video').pause(); });
+      });
+    })();
+  </script>
 </body>
 
 </html>
