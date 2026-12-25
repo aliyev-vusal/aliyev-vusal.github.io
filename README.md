@@ -1,13 +1,37 @@
-# Vusal Aliyev, Portfolio
+# Vusal Aliyev — Portfolio
 
-Persönliche Website von Vusal Aliyev, BI- und Data-Engineer in Bamberg.
+Persönliches Portfolio-Website von Vusal Aliyev, Data Analyst aus Bamberg.
 
 Live: [aliyev-vusal.github.io](https://aliyev-vusal.github.io)
 
-## Aufbau
+## Über das Projekt
 
-- `index.html`: gesamte Seite mit Texten in Deutsch, Englisch und Aserbaidschanisch
-- `assets/img/covers/`: animierte SVG-Titelbilder der Projekte (erfundene Werte, keine Projektdaten)
-- `assets/fonts/`: lokal gehostete Schriften Familjen Grotesk und Onest (SIL Open Font License)
+Statische Portfolio-Website mit mehrsprachiger Unterstützung (Deutsch, Englisch, Azerbaijanisch). Gebaut mit HTML, CSS, Bootstrap und Vanilla JavaScript.
 
-Ohne Framework und ohne externe Skripte. Gehostet mit GitHub Pages.
+## Funktionen
+
+- Dreisprachige Benutzeroberfläche (DE / EN / AZ)
+- Projektgalerie mit Power BI Dashboards
+- Kenntnisse & Tools Übersicht
+- Lebenslauf-Sektion
+- Kontaktformular
+- Responsives Design (Mobile-First)
+
+## Tech Stack
+
+- HTML5 / CSS3
+- Bootstrap 4
+- JavaScript (Vanilla)
+- AOS (Animate on Scroll)
+- GitHub Pages (Hosting)
+
+## Struktur
+
+```
+├── index.html              # Hauptseite (mehrsprachig)
+├── assets/
+│   ├── css/style.css       # Hauptstylesheet
+│   ├── img/                # Bilder & Screenshots
+│   └── js/                 # JavaScript-Dateien
+└── _config.yml             # GitHub Pages Konfiguration
+```
